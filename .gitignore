@@ -1,0 +1,12 @@
+**/.vs
+**/.vscode
+**/bin
+**/obj
+**/*.db
+**/*.sqlite
+**/*.log
+**/*.user
+**/.suo
+**/.futdcache*
+**/*DocumentLayout*
+**/*CopilotIndices*
