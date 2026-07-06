@@ -1,0 +1,23 @@
+@ecommerce_api_HostAddress = http://localhost:5008
+
+GET {{ecommerce_api_HostAddress}}/products/
+Accept: application/json
+
+###
+
+GET {{ecommerce_api_HostAddress}}/products/1
+Accept: application/json
+
+###
+
+POST {{ecommerce_api_HostAddress}}/products/
+Content-Type: application/json
+
+{
+  "name": "Apple iPhone 15 Pro (Natural Titanium, 256 GB)",
+  "description": "A17 Pro chip, 48MP Main camera, Aerospace-grade titanium",
+  "price": 1099.00,
+  "createdAt": "2026-06-05T01:23:21.896208"
+}
+
+###
